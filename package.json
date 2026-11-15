@@ -1,0 +1,28 @@
+{
+  "name": "clone-tabnews-ia",
+  "version": "1.0.0",
+  "description": "Implementação do https://tabnews.com.br utilizando agentes de IA",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EduardoM-GO/clone-tabnews-ia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/EduardoM-GO/clone-tabnews-ia/issues"
+  },
+  "homepage": "https://github.com/EduardoM-GO/clone-tabnews-ia#readme",
+  "dependencies": {
+    "next": "^16.2.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
