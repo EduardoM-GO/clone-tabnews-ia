@@ -17,6 +17,9 @@
    - Toda rota da aplicação (páginas e endpoints de API) precisa de um teste E2E em `tests/` que acesse o servidor e o banco de dados de verdade (sem mocks de banco).
 4. **Qualidade e Deploy**:
    - Validar alterações com `npm test`, `npm run lint` e `npm run format:check` antes de enviar commits para a branch `main`.
+5. **Fluxo de Trabalho (GitHub Flow)**:
+   - Seguir o **GitHub Flow** para todas as alterações: criar uma nova branch sempre partindo da `main` atualizada, abrir um Pull Request e fazer o merge na `main`.
+   - Após o merge do Pull Request, atualizar a `main` local e apagar tanto a branch local quanto a branch remota.
 
 ## Comandos Principais
 
