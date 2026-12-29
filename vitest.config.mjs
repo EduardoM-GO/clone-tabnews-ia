@@ -4,5 +4,8 @@ export default defineConfig({
   test: {
     include: ["tests/**/*.test.js"],
     fileParallelism: false,
+    expect: {
+      requireAssertions: true,
+    },
   },
 });
