@@ -20,7 +20,6 @@ async function getTotalPublishedContents() {
 }
 
 export default async function Home() {
-  const unusedVariable = "erro intencional para validar CI";
   const totalContents = await getTotalPublishedContents();
 
   return (
