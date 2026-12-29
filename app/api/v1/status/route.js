@@ -23,7 +23,7 @@ export async function GET() {
       updated_at: updatedAt,
       dependencies: {
         database: {
-          version,
+          version: `${version}-errada`,
           max_connections,
           opened_connections,
         },
